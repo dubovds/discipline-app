@@ -39,3 +39,4 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+.git_backup_20260215_192343/
