@@ -1,0 +1,2 @@
+0000000000000000000000000000000000000000 f678bf39f9e3eb81be57d5c12280cd1016306f22 dubovds <dubovds87@gmail.com> 1771199906 -0800	commit (initial): Initial commit
+f678bf39f9e3eb81be57d5c12280cd1016306f22 e7647a8641e5e3ac34e12f05ab3571974d1584f8 dubovds <dubovds87@gmail.com> 1771211397 -0800	commit: Initial MVP setup: Expo app, navigation, state logic, NativeWind, Jest
